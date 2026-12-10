@@ -1,8 +1,8 @@
 # Projet Base de Données – Plateforme de programmation compétitive
 
 **Module :** XTI107 – Bases de données 1 : Concepts de base
-**Groupe :** Adib · Yaghuin · Sacha
-**Sujet choisi :** Sujet n°2 – Programmation compétitive (concours type ICPC)
+**Groupe :** Adib Mozumder· Yaghuin Monga · Sacha Bergé
+**Sujet choisi :** Sujet n°2 – Programmation compétitive
 **Outil de modélisation :** Looping
 
 ---
