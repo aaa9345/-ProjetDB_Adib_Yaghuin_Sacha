@@ -28,7 +28,7 @@ La base de données doit gérer les utilisateurs (candidats et organisateurs), l
 
 ## 2. MCD
 
-![MCD](mcd.png)
+![MCD](mcd.png.png)
 
 ---
 
