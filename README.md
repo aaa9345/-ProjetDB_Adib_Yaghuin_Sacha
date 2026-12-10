@@ -14,7 +14,6 @@
 3. [Dictionnaire des entités](#3-dictionnaire-des-entités)
 4. [Choix de modélisation](#4-choix-de-modélisation)
 5. [Respect de la 3FN](#5-respect-de-la-3fn)
-6. [Règles de gestion non exprimables dans le MCD](#6-règles-de-gestion-non-exprimables-dans-le-mcd)
 
 ---
 
